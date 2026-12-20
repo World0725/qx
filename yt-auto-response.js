@@ -158,7 +158,7 @@ SOFTWARE.
       ...defaults,
       autoHd: true,
       blockGames: true,
-      blockLibrary: true,
+      blockLibrary: false,
       blockShorts: true,
       blockStore: true,
       blockUpload: true,
